@@ -1,6 +1,6 @@
 # Amar P. (`0xAMAR`)
 
-Cybersecurity enthusiast focused on penetration testing, network security, and building practical, local-first security tools. Learning through authorized hands-on labs, reproducible write-ups, and open-source contributions (BSc in Computer Science with Electronics, 2023–2026).
+Cybersecurity enthusiast focused on penetration testing, network security, and practical, local-first security tooling. Learning through authorized hands-on labs, reproducible write-ups, and building open-source projects. Undergraduate studies in BSc Computer Science with Electronics (2023–2026).
 
 ---
 
