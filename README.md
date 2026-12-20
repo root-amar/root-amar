@@ -1,6 +1,6 @@
 # Amar P. (`0xAMAR`)
 
-Cybersecurity enthusiast focused on penetration testing, network security, and practical, local-first security tooling. Learning through authorized hands-on labs, reproducible write-ups, and building open-source projects. Undergraduate studies in BSc Computer Science with Electronics (2023–2026).
+Cybersecurity enthusiast focused on penetration testing, network security, and practical, local-first security tooling. Learning through authorized hands-on labs, reproducible write-ups, and building open-source projects. BSc Computer Science with Electronics (2023–2026).
 
 ---
 
@@ -17,10 +17,15 @@ Cybersecurity enthusiast focused on penetration testing, network security, and p
 ## Skills & Tools
 
 - **Reconnaissance & Networking:** Nmap (NSE scripts), Wireshark, Netcat, Arping, SMBclient, RPCclient, Enum4linux
-- **Web Application Security:** Burp Suite, SQLmap, Gobuster, Feroxbuster, DIRB, Nikto, OWASP Top 10, Wappalyzer
+- **Web Application Security:** Burp Suite, SQLmap, Gobuster, Feroxbuster, DIRB, Nikto, OWASP Top 10
 - **Testing & Exploitation:** Metasploit Framework, MSFvenom, Exploit-DB / Searchsploit, THC-Hydra, John the Ripper, Cadaver, DAVTest
-- **Linux & Privilege Escalation:** Kali Linux, LinPEAS, sudo / GTFOBins, SUID/SGID auditing, cron auditing, Bash scripting
+- **Linux & Privilege Escalation:** Kali Linux, sudo / GTFOBins, SUID/SGID auditing, cron auditing, Bash scripting
 - **Development & Reporting:** TypeScript, Next.js, React, Tailwind CSS, Git & GitHub, Markdown, MITRE ATT&CK® Enterprise, CVSS v3.1
+
+### Currently Learning
+
+- **Wappalyzer** — Web technology fingerprinting
+- **LinPEAS** — Automated Linux privilege escalation enumeration
 
 ---
 
